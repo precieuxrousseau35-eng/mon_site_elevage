@@ -1,0 +1,231 @@
+:root {
+    --primary-color: #A65E2E;
+    --secondary-color: #6B8E4E;
+    --background-color: #FDF6EC;
+    --background-alt-color: #F1E4D0;
+    --text-color: #3B2A1A;
+    --white-color: #FFFFFF;
+
+    --heading-font: 'Poppins', 'Segoe UI', sans-serif;
+    --body-font: 'Open Sans', Arial, sans-serif;
+
+    --section-spacing: 3rem;
+    --border-radius: 10px;
+}
+
+
+
+body {
+    font-family: var(--body-font);
+    color: var(--text-color);
+    background-color: var(--background-color);
+    line-height: 1.6;
+}
+
+h1, h2, h3 {
+    font-family: var(--heading-font);
+    color: var(--primary-color);
+}
+
+h2 {
+    font-size: 1.8rem;
+    border-bottom: 3px solid var(--secondary-color);
+    display: inline-block;
+    padding-bottom: 0.3rem;
+    margin-bottom: 1.5rem;
+}
+
+a {
+    color: var(--primary-color);
+}
+
+
+
+.navbar-custom {
+    background-color: var(--primary-color);
+}
+
+.navbar-custom .navbar-brand {
+    color: var(--white-color);
+    font-family: var(--heading-font);
+}
+
+.navbar-custom .nav-link {
+    color: var(--background-alt-color);
+    font-weight: 600;
+    transition: color 0.3s ease;
+}
+
+.navbar-custom .nav-link:hover,
+.navbar-custom .nav-link.active {
+    color: var(--white-color);
+}
+
+
+
+main section {
+    padding: var(--section-spacing) 0;
+}
+
+main section:nth-of-type(even) {
+    background-color: var(--background-alt-color);
+}
+
+
+
+#banner .carousel-item img {
+    height: 320px;
+    width: 100%;
+    object-fit: cover;
+}
+
+#banner .carousel-caption h2 {
+    color: var(--white-color);
+    border-bottom: none;
+    text-shadow: 0 2px 6px rgba(0,0,0,0.6);
+}
+
+.alert-success {
+    background-color: var(--secondary-color);
+    color: var(--white-color);
+    border: none;
+    border-radius: var(--border-radius);
+}
+
+.highlight-card {
+    border: none;
+    border-top: 4px solid var(--secondary-color);
+    border-radius: var(--border-radius);
+    box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+    transition: transform 0.3s ease;
+}
+
+.highlight-card:hover {
+    transform: translateY(-6px);
+}
+
+.btn-custom {
+    background-color: var(--secondary-color);
+    border-color: var(--secondary-color);
+    color: var(--white-color);
+    font-weight: 600;
+}
+
+.btn-custom:hover {
+    background-color: var(--primary-color);
+    border-color: var(--primary-color);
+    color: var(--white-color);
+}
+
+
+.product {
+    border: none;
+    border-radius: var(--border-radius);
+    overflow: hidden;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.product:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 6px 14px rgba(0,0,0,0.15);
+}
+
+.product .card-img-top {
+    height: 180px;
+    object-fit: contain;
+}
+
+.text-price {
+    color: var(--secondary-color);
+}
+
+
+
+.team-member {
+    border: none;
+    border-radius: var(--border-radius);
+    box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+}
+
+.team-member img {
+    width: 180px;
+    height: 180px;
+    object-fit: cover;
+    border: 3px solid var(--secondary-color);
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.accordion-button:not(.collapsed) {
+    background-color: var(--secondary-color);
+    color: var(--white-color);
+}
+
+.accordion-button:focus {
+    box-shadow: 0 0 0 3px rgba(107, 142, 78, 0.25);
+}
+
+
+
+#contact-form .form-control:focus {
+    border-color: var(--secondary-color);
+    box-shadow: 0 0 0 3px rgba(107, 142, 78, 0.2);
+}
+
+address {
+    background-color: var(--white-color);
+    padding: 1.5rem;
+    border-radius: var(--border-radius);
+    box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+}
+
+#hours .table thead th {
+    background-color: var(--primary-color);
+    color: var(--white-color);
+}
+
+.modal-header {
+    background-color: var(--primary-color);
+    color: var(--white-color);
+}
+
+.modal-header .btn-close {
+    filter: invert(1);
+}
+
+
+
+footer {
+    background-color: var(--text-color);
+    color: var(--background-color);
+    text-align: center;
+    padding: 2rem 1.5rem;
+    margin-top: 2rem;
+}
+
+footer a {
+    color: var(--background-color);
+    text-decoration: none;
+}
+
+footer a:hover {
+    color: var(--background-alt-color);
+    text-decoration: underline;
+}
+
+footer .list-inline-item {
+    margin: 0 0.5rem;
+}
+
+
+
+@media (max-width: 768px) {
+    #banner .carousel-item img {
+        height: 260px;
+    }
+
+    h2 {
+        font-size: 1.5rem;
+    }
+}

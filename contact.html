@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="bootstrap.min.css">
+    <link rel="stylesheet" href="style.css">
+    <title>Ferme agropastoral le Rousseau - Contact</title>
+
+  
+</head>
+<body>
+
+    <header>
+        <nav class="navbar navbar-expand-lg navbar-dark navbar-custom sticky-top">
+            <div class="container">
+                <a class="navbar-brand fw-bold" href="index.html">Ferme agropastoral le Rousseau</a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                        data-bs-target="#navMenu" aria-controls="navMenu"
+                        aria-expanded="false" aria-label="Ouvrir le menu">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navMenu">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item"><a class="nav-link" href="index.html">Accueil</a></li>
+                        <li class="nav-item"><a class="nav-link" href="produits.html">Produits / Services</a></li>
+                        <li class="nav-item"><a class="nav-link" href="apropos.html">À propos</a></li>
+                        <li class="nav-item"><a class="nav-link active" aria-current="page" href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+
+        <section id="contact-intro">
+            <div class="container">
+                <h2>Contactez-nous</h2>
+                <p>Une question sur nos volailles ? Une commande à passer ? Écrivez-nous ou passez nous voir.</p>
+            </div>
+        </section>
+
+        
+        <section id="contact-form">
+            <div class="container">
+                <h2>Formulaire de commande</h2>
+                <div class="row">
+                    <div class="col-lg-7">
+                        <form>
+                            <div class="mb-3">
+                                <label for="nom" class="form-label">Nom complet</label>
+                                <input type="text" class="form-control" id="nom" name="nom" placeholder="Votre nom" required>
+                            </div>
+
+                            <div class="mb-3">
+                                <label for="email" class="form-label">Adresse e-mail</label>
+                                <input type="email" class="form-control" id="email" name="email" placeholder="votre@email.com" required>
+                            </div>
+
+                            <div class="mb-3">
+                                <label for="message" class="form-label">Message</label>
+                                <textarea class="form-control" id="message" name="message" rows="6" placeholder="Votre message..." required></textarea>
+                            </div>
+
+                            
+                            <button type="button" class="btn btn-custom" data-bs-toggle="modal" data-bs-target="#confirmModal">
+                                Envoyer
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Modal de confirmation -->
+        <div class="modal fade" id="confirmModal" tabindex="-1" aria-labelledby="confirmModalLabel" aria-hidden="true">
+            <div class="modal-dialog">
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <h5 class="modal-title" id="confirmModalLabel">Message envoyé</h5>
+                        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Fermer"></button>
+                    </div>
+                    <div class="modal-body">
+                        Merci pour votre message ! Nous vous répondrons dans les plus brefs délais.
+                    </div>
+                    <div class="modal-footer">
+                        <button type="button" class="btn btn-custom" data-bs-dismiss="modal">Fermer</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        
+        <section id="contact-info">
+            <div class="container">
+                <h2>Nos coordonnées</h2>
+                <address>
+                    <p>Adresse : 12 Avenue le Rousseau, Quartier Résidentiel,Brazzaville </p>
+                    <p>Téléphone : +242 06 974 67 33</p>
+                    <p>E-mail : contact@FermeagropastoralleRousseau.cd</p>
+                </address>
+            </div>
+        </section>
+
+    
+        <section id="hours">
+            <div class="container">
+                <h2>Horaires d'ouverture</h2>
+                <div class="table-responsive">
+                    <table class="table table-striped table-bordered">
+                        <thead>
+                            <tr>
+                                <th>Jour</th>
+                                <th>Horaires</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Lundi - Vendredi</td>
+                                <td>07h00 - 18h00</td>
+                            </tr>
+                            <tr>
+                                <td>Samedi</td>
+                                <td>08h00 - 16h00</td>
+                            </tr>
+                            <tr>
+                                <td>Dimanche</td>
+                                <td>Fermé</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+        
+       
+
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026  Ferme agropastoral le Rousseau. Tous droits réservés.</p>
+          
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
